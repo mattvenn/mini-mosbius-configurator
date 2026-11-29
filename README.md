@@ -1,6 +1,6 @@
 # Mini MOSbius Configurator
 
-[![Made with Claude](https://img.shields.io/badge/Made%20with-Claude-D97757?logo=anthropic&logoColor=white)](https://claude.com/claude-code)
+[![Made with Gen AI](https://img.shields.io/badge/Made%20with-Gen%20AI-4B5563)](https://github.com/mattvenn/mini-mosbius-configurator)
 
 This project is for people learning analog microelectronics.
 
